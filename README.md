@@ -13,9 +13,10 @@ Non-invasive cardiovascular disease (CVD) detection using photoplethysmography (
 ![System Architecture](System_architecture.png)
 
 ## Dataset
-Evaluated on subject-level PPG waveform CSV files paired with SBP, DBP, and HR across 5-fold stratified cross-validation. Raw dataset files are intentionally omitted from this repository due to size and data-use restrictions.
+Evaluated on subject-level PPG waveform CSV files paired with SBP, DBP, and HR (**56 total samples** evaluated across 5-fold stratified cross-validation). Raw dataset files are intentionally omitted from this repository due to size and data-use restrictions.
 
 ## Results
+- **Total Evaluated Samples:** 56 (5-fold stratified CV)
 - **Mean Accuracy:** 0.93
 - **Mean AUC:** 0.933
 
@@ -24,5 +25,7 @@ Evaluated on subject-level PPG waveform CSV files paired with SBP, DBP, and HR a
 ## Requirements & Running
 - Python 3.10 with `numpy`, `pandas`, `scikit-learn`, and `tensorflow` (Keras).
 - Place subject `.csv` files in the parent folder of `PROJECT.py` (or adjust `base_dir`), then run:
-  ```bash
-  python PROJECT.py
+
+```bash
+python PROJECT.py
+
