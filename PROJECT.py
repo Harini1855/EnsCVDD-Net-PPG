@@ -1,3 +1,9 @@
+"""
+EnsCVDD-Net-PPG: Non-invasive CVD detection from PPG waveforms and vitals (SBP, DBP, HR).
+Pipeline: feature extraction -> ANOVA + Chi-Square fusion -> 5-fold StratifiedKFold -> 1D CNN-GRU.
+Dataset: Raw CSV files are omitted from this repository (see README.md).
+Architecture & results visuals: See README.md (System_architecture.png, Classification report.png).
+"""
 import os
 import glob
 import warnings
@@ -228,9 +234,10 @@ for train_idx,test_idx in skf.split(ppg_features,y):
     y=y_train)
 
     class_weights=dict(enumerate(weights))
-
+    
     # ==========================================
-    # LeNet + GRU MODEL
+    #System_architecture.png in README.md
+    #LeNet + GRU MODEL
     # ==========================================
 
     ppg_input = Input(shape=(120,1))
@@ -309,6 +316,7 @@ for train_idx,test_idx in skf.split(ppg_features,y):
     fold+=1
 
 # ==========================================================
+# Classification report.png in README.md.
 # FINAL RESULT
 # ==========================================================
 
