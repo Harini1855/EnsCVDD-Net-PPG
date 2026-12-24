@@ -1,7 +1,7 @@
 """
 EnsCVDD-Net-PPG: Non-invasive CVD detection from PPG waveforms and vitals (SBP, DBP, HR).
 Pipeline: feature extraction -> ANOVA + Chi-Square fusion -> 5-fold StratifiedKFold -> 1D CNN-GRU.
-Dataset: Raw CSV files are omitted from this repository (see README.md).
+Dataset: 56 samples evaluated across 5-fold cross-validation; Raw CSV files are omitted from this repository (see README.md).
 Architecture & results visuals: See README.md (System_architecture.png, Classification report.png).
 """
 import os
